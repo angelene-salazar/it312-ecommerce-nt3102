@@ -28,7 +28,7 @@ The admin home page (`/admin`): sales figures, orders by status, top products, l
 - [ ] 1. Orders by status and top 5 products by quantity sold on the dashboard
 - [ ] 2. Sales report page with a date range (`/admin/reports/sales`)
 - [ ] 3. CSV export of the report
-- [ ] 4. Admin menu partial (`dashboard::partials.admin-menu`) other teams add their links to + feature tests (403 for customers, figures match orders)
+- [x] 4. Admin menu partial (`dashboard::partials.admin-menu`) other teams add their links to + feature tests (403 for customers, figures match orders)
 
 **Your work: Stretch items (bonus, after all Musts)**
 - [ ] Daily sales chart (Chart.js from a CDN)
@@ -67,3 +67,4 @@ None.
 | Date | Change | PR # | Author |
 | --- | --- | --- | --- |
 | | Starter code from instructor | — | Instructor |
+| 2026-12-18 | Add reusable admin menu partial and AdminMenuTest (Must 4) | PR 1 | Angelene Bascon Salazar |
